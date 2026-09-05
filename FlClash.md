@@ -6,6 +6,10 @@
 
 FlClash 是一款基于 Flutter 开发的开源、跨平台图形化代理客户端，支持 Android、Windows、macOS 和 Linux（iOS 版亦在积极开发中）。它以 Material Design 3 为设计语言，提供了极度一致且丝滑的交互体验，是目前 Clash 生态中 UI 视觉与操作逻辑最符合现代审美的客户端之一。
 
+## 软件界面
+
+![FlClash 主界面]https://github.com/user-attachments/assets/d4e9c1b6-b93f-4b7c-9843-568fc4ed0d6f()
+
 ## 官网下载
 
 - [FlClash GitHub 下载](https://github.com/chen08209/FlClash/releases)
