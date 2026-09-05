@@ -6,6 +6,10 @@
 
 Clash for Windows（简称 CFW）是一款基于 Electron 框架开发的图形化代理客户端，也是 Clash 核心在 Windows 系统上最流行的 UI 实现。它以强大的可视化配置文件管理、延迟测速以及精美的仪表盘设计，彻底改变了用户在 Windows 上进行网络分流和调试的体验。
 
+## 软件界面
+
+![Clash for Windows 主界面](https://github.com/user-attachments/assets/28a24141-34ec-4a46-bcdd-1c810cfe1e1f)
+
 ## 官网下载
 
 - [Clash for Windows GitHub 下载](https://clashforwindows.org/clash-for-windows-github/)
