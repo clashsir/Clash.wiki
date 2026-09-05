@@ -6,6 +6,10 @@
 
 Karing 是一款基于 sing-box 内核开发的开源、全平台代理客户端。它不仅拥有极高的颜值，更在功能上实现了对移动端、桌面端以及电视端（Apple TV）的全面覆盖。Karing 的设计哲学是简洁而不简单，旨在通过自动化的配置逻辑，让复杂的分流规则变得触手可及。
 
+## 软件界面
+
+![Karing 主界面](https://github.com/user-attachments/assets/31e8260c-f84c-4378-b9b7-8cbc8b81edcf)
+
 ## 官网下载
 
 - [Karing GitHub 下载](https://github.com/KaringX/karing/releases)
