@@ -6,6 +6,10 @@
 
 Clash Verge 是一款基于 Tauri 框架开发的开源桌面客户端，支持 Windows、macOS 和 Linux。作为 Clash for Windows 停更后的热门继任者，它以更简洁的界面（基于 Vue 3）和更轻量级的资源占用受到了广大网络调试爱好者的青睐。
 
+## 软件界面
+
+![Clash Verge 主界面](https://github.com/user-attachments/assets/20eda0ed-ae31-46d2-9383-79c7e5d3ccbb)
+
 ## 官网下载
 
 - [Clash Verge GitHub 下载](https://clashverge.org/clash-verge-github/)
