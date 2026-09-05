@@ -6,6 +6,10 @@
 
 Clash Nyanpasu 是一款基于 Tauri 框架开发的开源图形化客户端，旨在为 Windows、macOS 和 Linux 用户提供更轻量、更快速的 Clash 体验。作为 Clash 社区中极具活力的后起之秀，它不仅继承了 Clash Verge 的简洁交互，更实现了对内核性能的深度重构（如集成 React 19 以优化 UI 响应）。
 
+## 软件界面
+
+![Clash Nyanpasu 主界面](https://github.com/user-attachments/assets/b706520d-f423-4a5b-970c-2f20c808f5ca)
+
 ## 官网下载
 
 - [Clash Nyanpasu GitHub 下载](https://github.com/LibNyanpasu/clash-nyanpasu/releases)
