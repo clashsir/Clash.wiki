@@ -6,6 +6,10 @@
 
 Clash Verge Rev 是原 Clash Verge 项目的社区继任者。它是一款使用 Tauri 2 和 Rust 构建的现代化桌面客户端，旨在为用户提供更轻量、更安全且功能更丰富的网络调试体验。作为目前 Clash 生态中更新最活跃的分支，它完美填补了原版停更后的空白。
 
+## 软件界面
+
+![Clash Verge Rev 主界面](https://github.com/user-attachments/assets/b8604ddf-4868-43cd-9e1e-b3745f56204e)
+
 ## 官网下载
 
 - [Clash Verge Rev GitHub 下载](https://github.com/clash-verge-rev/clash-verge-rev/releases)
