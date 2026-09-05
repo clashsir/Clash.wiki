@@ -6,6 +6,10 @@
 
 Clash Meta for Android (CMFA) 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源代理客户端。它在继承了原版 Clash for Android 优秀交互界面的基础上，彻底解开了内核协议的限制。作为安卓端的主流选择，它完美解决了旧版客户端无法识别新一代加密协议的痛点。
 
+## 软件界面
+
+![Clash Meta For Android 主界面](https://github.com/user-attachments/assets/58a0c5fe-65c0-434d-acd5-3af725d4b2e8)
+
 ## 官网下载
 
 - [Clash Meta for Android GitHub 下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)
