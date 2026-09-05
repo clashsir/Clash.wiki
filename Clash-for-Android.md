@@ -6,6 +6,10 @@
 
 Clash for Android (简称 CFA) 是一款基于 Clash 核心的安卓客户端，以其强大的规则路由能力和高度自定义的配置文件（YAML 格式）著称。它通过安卓系统的 VpnService 接口实现全局或分应用的流量接管，是目前安卓平台上功能最全面、使用最广泛的代理网络工具之一。
 
+## 软件界面
+
+![Clash for Android 主界面](https://github.com/user-attachments/assets/b0f90c18-a471-4181-a86b-28b5327b824c)
+
 ## 官网下载
 
 - [Clash for Android GitHub 下载](https://clashforandroid.org/clash-for-android-github/)
