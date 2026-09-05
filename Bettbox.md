@@ -6,6 +6,10 @@
 
 Bettbox 是一款基于新一代高性能内核开发的网络通用代理客户端。软件完美支持 VLESS、Trojan、Hysteria2 及 TUIC 等多种主流加密协议，主打低内存损耗与疾速连接响应。内置智能规则分流、节点自动测速与网络安全防护功能，完美适配多终端环境，是为您提供隐私安全保障与全场景网络加速的智能专家。
 
+## 软件界面
+
+![Bettbox 主界面](https://github.com/user-attachments/assets/1d69dcff-cfe9-42ba-9eb6-562ef53f9208)
+
 ## 官网下载
 
 - [Bettbox GitHub 下载](https://github.com/appshubcc/Bettbox/releases)
