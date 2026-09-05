@@ -6,6 +6,10 @@
 
 ClashX Meta 是一款基于开源项目 Mihomo（原 Clash Meta）内核开发的 macOS 图形化代理客户端。它延续了原版 ClashX 简洁、原生的系统菜单栏操作风格，同时打破了原版内核对新兴协议支持的限制。
 
+## 软件界面
+
+![ClashX Meta 主界面](https://github.com/user-attachments/assets/8cf09e5f-1a55-40c7-9acd-47fa433a32d8)
+
 ## 官网下载
 
 - [ClashX Meta GitHub 下载](https://github.com/MetaCubeX/ClashX.Meta/releases)
