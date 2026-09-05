@@ -6,6 +6,10 @@
 
 Clash Mi 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源、全平台代理客户端。它不仅继承了 Clash 强大的规则分流功能，更通过现代化的前端架构，实现了在 iOS、Android、Windows、macOS 甚至 Apple TV 上的高度一致性体验。其核心理念是简单、强大且全能，完美兼容多种主流订阅格式。
 
+## 软件界面
+
+![Clash Mi 主界面](https://github.com/user-attachments/assets/313e605e-0511-4634-88ed-14e8f07b0294)
+
 ## 官网下载
 
 - [Clash Mi GitHub 下载](https://github.com/KaringX/clashmi/releases)
