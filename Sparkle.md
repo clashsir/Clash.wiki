@@ -6,6 +6,10 @@
 
 Sparkle是一款开箱即用的跨平台开源网络代理客户端。软件由强大的 Mihomo 内核驱动，全方位支持 VLESS、Hysteria 2、TUIC 等全主流加密协议。它最大的特性在于主打免服务模式运行 TUN 全局流量接管，免去了传统工具复杂的权限配置。深度集成了 Sub-Store 订阅管理，并支持 WebDAV 一键备份与强悍的配置文件覆写功能，为您带来兼顾极简体验与极致性能的智能分流加速利器。
 
+## 软件界面
+
+![Sparkle 主界面](https://github.com/user-attachments/assets/ecd0ab94-d7cb-49bb-981c-bd551da26ac7)
+
 ## 官网下载
 
 - [Sparkle GitHub 下载](https://github.com/xishang0128/sparkle/releases)
