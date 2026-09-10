@@ -43,19 +43,19 @@ Surfboard 是一款在安卓平台上极具声望的高性能网络调试工具�
 
 获得节点服务器信息后，就可以开始添加配置文件了，点击软件主界面底部配置选项卡，如下图所示一共有四种添加方式，分别是扫描二维码导入、从文件导入、从零开始、从URL导入，一般选择从URL导入即可。
 
-![alt](url)
+![Surfboard 添加配置文件](https://github.com/user-attachments/assets/2dc14c67-8ade-4d8d-a4b8-dc94bc7735e5)
 
 点击软件底部配置选项卡，点击➕号，然后选择从 URL 导入，如下图所示：
 
-![alt](url)
+![Surfboard 从URL导入](https://github.com/user-attachments/assets/237dd992-1d9b-40e6-97c3-6986a93dba22)
 
 随后在弹出的窗口中输入节点订阅地址，并点击导入，导入成功后，软件主界面底部会出现代理选项卡，如下图所示：
 
-![alt](url)
+![Surfboard 从URL导入节点订阅地址](https://github.com/user-attachments/assets/31760a3e-c8fe-4015-ae36-64b74d68b966)
 
 成功导入节点订阅地址之后，点击配置选项卡，点击软件右上角的按钮如下图所示更新节点订阅地址，然后点击代理选项卡，选择任意节点即可，如下图所示：
 
-![alt](url)
+![Surfboard 选择代理节点](https://github.com/user-attachments/assets/1a9031f7-c8fb-46d7-abfe-d039b2612467)
 
 至此通过URL导入节点成功，也是一般大部分机场推荐的方式。
 
@@ -63,7 +63,7 @@ Surfboard 是一款在安卓平台上极具声望的高性能网络调试工具�
 
 点击软件主界面底部仪表盘选显卡，可以看到右下角出现了一个播放按钮，点击播放按钮即可启动代理，如下图所示：
 
-![alt](url)
+![Surfboard 启动代理](https://github.com/user-attachments/assets/7e15e31d-5061-4e26-939b-a246a98b56b8)
 
 成功启动代理之后，仪表盘软件右下角的图标会变成计时器，即代表启动成功。
 
